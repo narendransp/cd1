@@ -1,2 +1,1 @@
-"Adding another line." 
-"Adding another line in b1." 
+combined changes from b1 and b2
